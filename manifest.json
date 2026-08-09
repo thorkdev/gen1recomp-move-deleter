@@ -1,0 +1,19 @@
+{
+  "id": "move-deleter",
+  "name": "Move Deleter",
+  "version": "0.1.0",
+  "api": 2,
+  "entry": "main.lua",
+  "profile": "content",
+  "game_version": ">=0.0.0-dev <1.0.0",
+  "category": "GAMEPLAY",
+  "priority": 100,
+  "permissions": ["engine_internals"],
+  "dependencies": [],
+  "optional_dependencies": [],
+  "conflicts": [],
+  "incompatible": [],
+  "experimental": false,
+  "description": "A free NPC on the Celadon Mart roof who deletes any move from a party POKéMON, HM moves included.",
+  "github": "thorkdev/gen1recomp-move-deleter"
+}
